@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Renato 👋
 
-<!--
-**otadeveloper/otadeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor front-end sênior, com mais de 10 anos de experiência e foco em Angular.
+Atualmente em transição para full stack.
 
-Here are some ideas to get you started:
+## Tecnologias
+- **Front-end:** Angular, TypeScript, APIs REST
+- **Back-end:** C#/.NET
+- **Estudando:** Java e Spring Boot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiência em
+Sistemas bancários, seguros, saúde e segurança pública.
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/renato-ota/) · [E-mail](mailto:ota.renato@gmail.com)
