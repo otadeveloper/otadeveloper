@@ -29,5 +29,5 @@ Estou adquirindo conhecimentos em **Java** e **Spring Boot**.
 
 ## 📫 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO)
-- E-mail: seu-email@exemplo.com
+- [LinkedIn](https://www.linkedin.com/in/renato-ota/)
+- E-mail: ota.renato@gmail.com
